@@ -40,7 +40,7 @@ A little curious, a little ambitious, and always chasing the next thing to learn
 
 ## currently building
 
-### Production-Ready Cloud-Native Infrastructure Platform
+### Production Ready Cloud Native Infrastructure Platform
 
 My main engineering project right now - building a cloud-native application platform from the ground up.
 
