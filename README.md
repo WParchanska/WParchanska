@@ -4,11 +4,10 @@
 
 *Building things, learning constantly and bringing a little sunshine into the terminal.*
 
-✦ Cloud & DevOps  
-✦ Automation & Infrastructure  
-✦ Python & Backend Development  
+Cloud & DevOps  
+Automation & Infrastructure  
+Python & Backend Development  
 
-☼ ───────────────────────── ☼
 
 </div>
 
