@@ -1,49 +1,71 @@
-## About me
+<div align="center">
 
-Hi! I'm interested in Cloud Engineering, DevOps and Infrastructure Automation.
+<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:FFF1B8,50:FFE08A,100:F5C84C&text=hello,%20world!&fontColor=806321&fontSize=52&fontAlignY=45&animation=fadeIn" width="100%" />
 
-I'm currently developing my technical skills through hands-on projects, focusing on building, deploying and maintaining applications and infrastructure.
+*Building things, learning constantly and bringing a little sunshine into the terminal.*
 
-I enjoy understanding how systems work, exploring new technologies and finding ways to make processes more efficient through automation.
+✦ Cloud & DevOps  
+✦ Automation & Infrastructure  
+✦ Python & Backend Development  
 
-## Areas of interest
+☼ ───────────────────────── ☼
 
-- Cloud Computing & Cloud Infrastructure
-- DevOps & Platform Engineering
-- Containerization & Orchestration
-- Infrastructure as Code
+</div>
+
+## 🌼 a little about me
+
+Hi! I'm a technology enthusiast exploring the world of **Cloud Engineering, DevOps and Infrastructure Automation**.
+
+I love discovering how things work behind the scenes: connecting code, infrastructure and automation to build systems that actually work.
+
+Currently learning, experimenting and building my way into the cloud native world.
+
+A little curious, a little ambitious, and always chasing the next thing to learn. 
+
+## ☁️ what I'm exploring
+
+- Cloud Computing & Cloud-Native Architecture
+- Docker & Containerization
+- Kubernetes & Orchestration
+- Terraform & Infrastructure as Code
 - CI/CD & GitOps
 - Monitoring & Observability
 - Infrastructure Security
+- Python & Backend Development
 
-## Technologies & Tools
+## my tech toolbox
 
-## Featured Project
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,fastapi,docker,kubernetes,terraform,linux,postgres,redis,githubactions,git&theme=light" />
+</p>
+
+## currently building
 
 ### Production-Ready Cloud-Native Infrastructure Platform
 
-A practical project focused on developing and deploying a cloud-native application platform.
+My main engineering project right now - building a cloud-native application platform from the ground up.
 
-**Technologies and components:**
-- Python & FastAPI
-- PostgreSQL & Redis
-- Docker & Docker Compose
-- Kubernetes
-- GitHub Actions
-- Alembic
-- Trivy & pip-audit
+| Component | Technology |
+|---|---|
+| Backend API | Python · FastAPI |
+| Database | PostgreSQL |
+| Message Queue | Redis |
+| Background Processing | Python Worker |
+| Containers | Docker · Docker Compose |
+| Orchestration | Kubernetes |
+| CI/CD | GitHub Actions |
+| Security | Trivy · pip-audit |
+| Migrations | Alembic |
 
-**Currently working on:** Kubernetes, infrastructure automation, GitOps, observability and public cloud deployment.
+*From a simple application to a complete infrastructure ecosystem.*
 
-## Currently learning
 
-- AWS / Azure
-- Terraform
-- Helm
-- Argo CD
-- Prometheus & Grafana
-- OpenTelemetry
+<div align="center">
 
+☼ ───────────────────────── ☼
+
+
+</div>
 
 <!--
 **WParchanska/WParchanska** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
